@@ -1,0 +1,13 @@
+# Ignore dataset folder
+aptos2019/
+
+# Ignore model files
+*.pth
+*.h5
+*.pkl
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
